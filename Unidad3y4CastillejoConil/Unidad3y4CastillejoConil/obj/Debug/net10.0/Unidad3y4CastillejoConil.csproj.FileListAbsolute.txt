@@ -1,0 +1,14 @@
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\bin\Debug\net10.0\Unidad3y4CastillejoConil.exe
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\bin\Debug\net10.0\Unidad3y4CastillejoConil.deps.json
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\bin\Debug\net10.0\Unidad3y4CastillejoConil.runtimeconfig.json
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\bin\Debug\net10.0\Unidad3y4CastillejoConil.dll
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\bin\Debug\net10.0\Unidad3y4CastillejoConil.pdb
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.AssemblyInfoInputs.cache
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.AssemblyInfo.cs
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.csproj.CoreCompileInputs.cache
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.dll
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\refint\Unidad3y4CastillejoConil.dll
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.pdb
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\Unidad3y4CastillejoConil.genruntimeconfig.cache
+C:\Users\Jesus C\source\repos\Unidad3y4CastillejoConil\Unidad3y4CastillejoConil\obj\Debug\net10.0\ref\Unidad3y4CastillejoConil.dll
